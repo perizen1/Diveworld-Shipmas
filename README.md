@@ -34,15 +34,8 @@ You need a recent desktop or phone browser with WebGL 2. Headphones recommended.
 
 Add `?q=phone` to the address for lighter graphics.
 
-## About this repository
+## Credits
 
-| Path | What it is |
-| --- | --- |
-| `index.html` | The page to open |
-| `assets/` | Compiled code, styles and artwork |
-| `_headers`, `vercel.json` | Security headers for Cloudflare and Vercel |
-
-This is the compiled release. The source code is private and is not included here.
 Made by Jeff, Zhi Hao and Alvin. See [LICENSE](LICENSE) for terms. Photographic textures are CC0, from Poly Haven. OpenAI, Claude and Gemini
 logos are trademarks of their respective owners; no affiliation or endorsement is implied.
 
