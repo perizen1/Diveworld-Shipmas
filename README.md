@@ -1,39 +1,12 @@
-# DiveWorld 🎄🤿
+# Diveworld-Shipmas
 
-*For the love of diving, building and a little Christmas magic.*
-
-DiveWorld is an interactive underwater world inside a glass Christmas ornament.
-Swim through a living coral reef, meet its inhabitants and discover how Christmas
-is celebrated beneath the waves.
-
-I built DiveWorld to bring two things I love together and share my favourite
-part of diving. You can plan a dive, but you never know what you'll see.
+An underwater Christmas dive inside a glass ball, running live in your browser with WebGL 2.
 
 ![A school of silver fish crossing the sunlit coral reef](screenshots/reef.jpg)
 
-## What awaits you underwater?
-
-- **Explore the reef** — Swim freely among the corals or slow down and take a closer look.
-- **Meet the locals** — Watch jellyfish drift by and look for octopuses and moray eels among the rocks.
-- **Rare encounters** — Look out into the blue. You might spot a manta ray or a whale shark.
-- **A living ocean** — Watch schools of fish gather to feed or scatter when a predator approaches.
-- **Event map** — Follow the markers to find passing wildlife and Christmas events.
-- **Christmas underwater** — Look out for festive submarines, falling presents and Santa’s sleigh pulled by dolphins.
-
-## Christmas sightings
-
-| A school of fish forms a star | A submarine delivers a Christmas greeting |
+| Star of the reef | Christmas greetings |
 | --- | --- |
 | ![Golden fish forming a five-pointed star above the reef](screenshots/reef-star.jpg) | ![A candy-striped submarine towing a Merry Christmas banner](screenshots/christmas-greeting.jpg) |
-
-## Expect the unexpected
-
-A rare sighting can make a dive unforgettable. Sometimes it comes down to
-being in the right place and looking in the right direction.
-
-I'll leave a few surprises for you to discover.
-
-**Merry Christmas and happy diving!** 🎄
 
 ## Run it
 
