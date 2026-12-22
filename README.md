@@ -1,12 +1,34 @@
-# Diveworld-Shipmas
+# Diveworld-Shipmas 🎄🤿
 
-An underwater Christmas dive inside a glass ball, running live in your browser with WebGL 2.
+**There's a living ocean inside this Christmas ornament. Dive in.**
+
+Swim freely through a coral reef full of life, live in your browser. You can plan a dive,
+but you never know what you'll see: a whale shark gliding out of the blue, hundreds of fish
+turning as one, or Santa passing overhead with a team of dolphins.
 
 ![A school of silver fish crossing the sunlit coral reef](screenshots/reef.jpg)
 
-| Star of the reef | Christmas greetings |
-| --- | --- |
-| ![Golden fish forming a five-pointed star above the reef](screenshots/reef-star.jpg) | ![A candy-striped submarine towing a Merry Christmas banner](screenshots/christmas-greeting.jpg) |
+## Encounters in the blue
+
+| Whale shark | Jack tornado | Hammerhead school |
+| --- | --- | --- |
+| ![A spotted whale shark gliding over the coral reef](screenshots/whale-shark.jpg) | ![Hundreds of silver jacks spiralling in a column below the surface](screenshots/jack-tornado.jpg) | ![A school of hammerhead sharks cruising beneath the sunlit surface](screenshots/hammerheads.jpg) |
+| A gentle giant cruises over the reef. | Silver jacks spiral up into the light. | Look up. They're right above you. |
+
+## Christmas beneath the waves
+
+| Santa's sleigh | Star of the reef | Special delivery |
+| --- | --- | --- |
+| ![Santa's sleigh pulled by dolphins wearing antlers, with presents falling behind](screenshots/santa-sleigh.jpg) | ![Golden fish forming a five-pointed star above the reef](screenshots/reef-star.jpg) | ![A candy-striped submarine towing a Merry Christmas banner](screenshots/christmas-greeting.jpg) |
+| Dolphins in antlers, presents tumbling behind. | Golden fish gather into a shining star. | A candy-striped submarine brings greetings. |
+
+## And there's more to discover
+
+These are just six of the surprises. Many more ocean encounters and Christmas moments are waiting,
+and octopuses, moray eels and jellyfish hide around the reef. Follow the event map, or
+simply drift and see what finds you.
+
+**Merry Christmas and happy diving!**
 
 ## Run it
 
